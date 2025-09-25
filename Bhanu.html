@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Demo</title>
+</head>
+<body>
+    <h1>JavaScript Concepts Demonstration</h1>
+    <p>Open your browser's **Console** to see the output of the JavaScript code.</p>
+    <button onclick="runDemo()">Run JavaScript Demo</button>
+    <p id="output-message"></p>
+
+    <script>
+        let greeting = "Hello, JavaScript World!";
+        const year = 2025;
+        let isDemoRunning = true;
+
+        let fruits = ["Apple", "Banana", "Cherry", "Date", "Elderberry"];
+
+        function processArray(items) {
+            console.log("--- Function Started ---");
+            console.log(`The array contains ${items.length} items.`);
+
+            for (let i = 0; i < items.length; i++) {
+                let item = items[i];
+                console.log(`Item at index ${i}: ${item}`);
+            }
+
+            console.log("--- Function Finished ---");
+
+            return `Successfully processed an array of ${items.length} fruits in ${year}.`;
+        }
+
+        function runDemo() {
+            console.log("--- Demo Execution Start ---");
+            console.log(greeting);
+            console.log(`Current year is: ${year}`);
+            console.log(`Is the demo active? ${isDemoRunning}`);
+            
+            let summary = processArray(fruits); 
+
+            document.getElementById('output-message').innerText = summary;
+            
+            console.log(summary);
+            console.log("--- Demo Execution Complete ---");
+        }
+
+    </script>
+</body>
+</html>
